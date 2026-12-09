@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#f3f6fa"/>
+  <rect x="0" y="0" width="1280" height="12" fill="#087e8b"/>
+  <text x="64" y="66" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#087e8b" letter-spacing="2">LỘ TRÌNH SẢN PHẨM AI · 90 NGÀY THỬ CÓ KIỂM SOÁT</text>
+  <text x="64" y="122" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#14213d">Giúp HR đọc CV nhanh hơn, giữ quyết định ở con người</text>
+  <text x="64" y="163" font-family="Arial, sans-serif" font-size="20" fill="#45556c">Trợ lý trích xuất bằng chứng từ CV; HR duyệt shortlist và mọi quyết định từ chối.</text>
+
+  <rect x="64" y="202" width="1152" height="112" rx="14" fill="#14213d"/>
+  <text x="92" y="244" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#72d6cf" letter-spacing="1">MỤC TIÊU VÀ QUYẾT ĐỊNH</text>
+  <text x="92" y="282" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">≥ 95% trích xuất đúng trên 500 trường · giảm thời gian đọc ≥ 20% · quyết định ngày 90</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="64" y="344" width="360" height="214" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+    <text x="88" y="382" font-size="15" font-weight="700" fill="#087e8b">BÂY GIỜ · NGÀY 0–90</text>
+    <text x="88" y="421" font-size="21" font-weight="700" fill="#14213d">Xây nền, thử có duyệt</text>
+    <text x="88" y="456" font-size="16" fill="#45556c">Bộ CV-job pairs được phép dùng</text>
+    <text x="88" y="484" font-size="16" fill="#45556c">Luồng HR duyệt, log và xử lý khiếu nại</text>
+    <text x="88" y="512" font-size="16" fill="#45556c">M0 → M1; HR quyết mọi shortlist/từ chối</text>
+    <rect x="64" y="344" width="8" height="214" rx="4" fill="#087e8b"/>
+
+    <rect x="460" y="344" width="360" height="214" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+    <text x="484" y="382" font-size="15" font-weight="700" fill="#d97706">TIẾP THEO · QUYẾT ĐỊNH NGÀY 180</text>
+    <text x="484" y="421" font-size="21" font-weight="700" fill="#14213d">Sắp xếp hồ sơ hỗ trợ HR</text>
+    <text x="484" y="456" font-size="16" fill="#45556c">Chỉ thử sau cổng chính xác và công bằng</text>
+    <text x="484" y="484" font-size="16" fill="#45556c">HR vẫn xem hồ sơ và quyết định tuyển</text>
+    <text x="484" y="512" font-size="16" fill="#45556c">Không tự loại ứng viên</text>
+    <rect x="460" y="344" width="8" height="214" rx="4" fill="#d97706"/>
+
+    <rect x="856" y="344" width="360" height="214" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+    <text x="880" y="382" font-size="15" font-weight="700" fill="#667085">SAU NÀY · CÓ ĐIỀU KIỆN</text>
+    <text x="880" y="421" font-size="21" font-weight="700" fill="#14213d">Chỉ tự động việc hành chính</text>
+    <text x="880" y="456" font-size="16" fill="#45556c">Ví dụ: hồ sơ trùng, gợi ý lịch phỏng vấn</text>
+    <text x="880" y="484" font-size="16" fill="#45556c">Mở rộng chỉ khi qua cổng kiểm chứng</text>
+    <text x="880" y="512" font-size="16" fill="#45556c">HR luôn quyết định tuyển chọn</text>
+    <rect x="856" y="344" width="8" height="214" rx="4" fill="#667085"/>
+  </g>
+
+  <rect x="64" y="584" width="1152" height="84" rx="14" fill="#e2f4f2"/>
+  <text x="88" y="618" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#075b63">CỔNG DỪNG</text>
+  <text x="88" y="646" font-family="Arial, sans-serif" font-size="17" fill="#14213d">Nếu có thông tin trọng yếu bịa hoặc phát hiện chênh lệch lỗi chưa xử lý: dừng pilot CV thật, chuyển về kiểm thử offline.</text>
+  <text x="64" y="698" font-family="Arial, sans-serif" font-size="13" fill="#667085">Chi phí là ước lượng, chưa có CS9 và chưa tính thời gian HR quyết định. Rà soát ngày 30 / 60 / 90, khi đổi mô hình, giá hoặc quy định.</text>
+</svg>

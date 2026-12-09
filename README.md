@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Vương Quang Thắng
+- Mã học viên: 2A202603855
+- Lớp: Track 1
+- Sản phẩm AI: Trợ lý AI hỗ trợ HR tóm tắt CV và đối chiếu bằng chứng với tiêu chí tuyển dụng; chuyên viên tuyển dụng xem xét mọi quyết định chọn hoặc từ chối ứng viên.
 
 | Nhiệm vụ | File |
 |---|---|
